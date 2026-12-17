@@ -25,3 +25,6 @@ The more tools and engines Resonite gets integrated with, the more powerful it b
 
 ### Building / generating cool worlds
 And of course, great way to help this and Resonite used more is to just use it to build cool things with it! :)
+
+### Generative AI contribution policy
+Any contributions to this and other `Yellow-Dog-Man` public repositories must follow our code contribution policy. Please read the policy here before contributing: https://policies.resonite.com/CodeContributorAI_Policy
